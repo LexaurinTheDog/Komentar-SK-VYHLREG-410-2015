@@ -430,7 +430,7 @@ Odsek 8 vymenúva prípady, keď sa záznamu prideľuje číslo spisu: vybavenie
 
 Odsek 12 rieši prechod spisu do nového roka: spis dostane nové číslo, ktoré sa vyznačí na pôvodnom obale, obsah spisu pokračuje ďalším poradovým číslom a v denníkoch oboch rokov sa vyznačia vzájomné odkazy. Odsek 13 určuje, že spis sa ukladá do registratúry roka posledného pridelenia čísla, a zakazuje vyňať záznamy z uzatvoreného spisu. Odsek 14 dovoľuje viesť z dôvodu efektívnosti iné evidencie o spisoch alebo zo spisov.
 
-Príklad: Žiadosť o dotáciu prijatá v októbri 2025 otvorí spis OÚ-BA-123/2025. Doplnenie prijaté vo februári 2026 dostane v obsahu spisu poradové číslo 4, spis nové číslo z denníka roka 2026 a uloží sa do registratúry roka 2026.
+Príklad: Žiadosť o dotáciu prijatá v októbri 2025 otvorí spis OÚ-BA-OD1-2025/000123. Doplnenie prijaté vo februári 2026 dostane v obsahu spisu poradové číslo 4, spis nové číslo z denníka roka 2026 a uloží sa do registratúry roka 2026.
 
 ### § 12 — Vybavovanie spisu
 
