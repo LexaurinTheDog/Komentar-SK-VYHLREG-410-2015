@@ -53,7 +53,7 @@ Pre prehľadnosť sú ustanovenia vyhlášky zoskupené do dvoch kapitol koment�
 
 ## Metóda
 
-Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (verzia 20230901) a jeho zhoda so zdrojom je overovaná automaticky. Poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Prílohy č. 1 až 6 sú v zdroji dostupné len ako samostatné súbory na stiahnutie; komentár vysvetľuje ich funkciu a štruktúru na základe paragrafového znenia, ktoré ich obsah určuje. Výklad vychádza zo samotného textu vyhlášky, jej systematiky, poznámok pod čiarou a z ustanovení zákonov, na ktoré vyhláška odkazuje, bez využitia komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie komentára.** Príklady v komentári sú fiktívne.
+Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (verzia 20230901) a jeho zhoda so zdrojom je overovaná automaticky. Poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Prílohy č. 1 až 6 sú v zdroji dostupné len ako samostatné súbory na stiahnutie; komentár vysvetľuje ich funkciu a štruktúru na základe paragrafového znenia, ktoré ich obsah určuje. Výklad vychádza zo samotného textu vyhlášky, jej systematiky, poznámok pod čiarou a z ustanovení zákonov, na ktoré vyhláška odkazuje, bez využitia komerčných právnych databáz. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Príklady v komentári sú fiktívne.
 
 ## Licencia a výhrada
 

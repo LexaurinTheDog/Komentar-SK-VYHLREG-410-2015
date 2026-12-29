@@ -432,6 +432,11 @@ Odsek 12 rieši prechod spisu do nového roka: spis dostane nové číslo, ktor�
 
 Príklad: Žiadosť o dotáciu prijatá v októbri 2025 otvorí spis OÚ-BA-OD1-2025/000123. Doplnenie prijaté vo februári 2026 dostane v obsahu spisu poradové číslo 4, spis nové číslo z denníka roka 2026 a uloží sa do registratúry roka 2026.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Stk/7/2023](https://obcan.justice.sk/content/public/item/0ba164d2-da6b-4b7c-a856-de8d4ee6bd3b) — 31. 3. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Stk-7-2023.md)
+  > „Záverom kasačný súd považuje za potrebné vytknúť správnym orgánom aj tú skutočnosť, že vedenie administratívneho spisu v danom prípade nie je v úplnom súlade s § 11 vyhlášky č. 410/2015 Z. z. o podrobnostiach výkonu správy registratúry orgánov verejnej moci a o tvorbe spisu, nakoľko písomnosti, ktoré sú v ňom obsiahnuté, neobsahujú základné číslo spisu a ani poradové číslo, pod ktorým sa v spise nachádzajú a pod ktorým majú byť zažurnalizované zapísané v obsahu spisu.“
+
 ### § 12 — Vybavovanie spisu
 
 **Znenie predpisu:**
